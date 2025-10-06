@@ -1,0 +1,18 @@
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Dependencies installed by pip
+venv/
+
+# OS/Editor temporary files
+.DS_Store
+.vscode/
+
+# Uploaded data
+uploads/
+
+# ML/Data artifacts (e.g., large processed files or model weights)
+*.pt
+*.bin
+*.npy

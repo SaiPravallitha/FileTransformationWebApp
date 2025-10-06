@@ -1,0 +1,584 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Upload Section */
+.upload-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.upload-area {
+    border: 3px dashed #ddd;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #667eea;
+    background-color: #f8f9ff;
+}
+
+.upload-area.dragover {
+    border-color: #667eea;
+    background-color: #f0f4ff;
+    transform: scale(1.02);
+}
+
+.upload-icon {
+    font-size: 3rem;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.upload-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.upload-content p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.supported-formats {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.upload-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.upload-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* File Info */
+.file-info {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8f9ff;
+    border-radius: 10px;
+    border: 1px solid #e1e5ff;
+}
+
+.file-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.file-details i {
+    font-size: 2rem;
+    color: #667eea;
+}
+
+.file-details div {
+    flex: 1;
+}
+
+.file-details h4 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.file-details p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.remove-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+    background: #ff5252;
+    transform: scale(1.1);
+}
+
+/* Content Section */
+.content-section, .processing-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.content-header, .processing-header {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.content-header h3, .processing-header h3 {
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.content-display {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+    font-family: 'Courier New', monospace;
+    line-height: 1.6;
+}
+
+/* Processing Buttons */
+.processing-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.process-btn {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.process-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+}
+
+.process-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Results Section */
+.processing-results {
+    background: #f8f9ff;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e1e5ff;
+}
+
+/* ... (Existing CSS) ... */
+
+/* Results Section */
+.processing-results {
+    background: #f8f9ff;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e1e5ff;
+}
+
+.results-header {
+    margin-bottom: 15px;
+}
+
+.results-header h4 {
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.results-content {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid #e9ecef;
+}
+
+/* ----------------------------------------------------- */
+/* ADD THE NEW STYLES BELOW THIS LINE */
+/* ----------------------------------------------------- */
+
+/* 1. Main Results Title (h5) - Larger and more prominent */
+.preprocessing-results h5,
+.augmentation-results h5 {
+    font-size: 1.5rem; 
+    color: #333;
+    margin-bottom: 25px; /* Increased margin */
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e1e5ff;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 2. Individual Result Section Containers (result-section) - Better separation */
+.result-section {
+    margin-bottom: 30px; /* More vertical space */
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* 3. Sub-Section Headers (h6) - Clearer and more distinct */
+.result-section h6 {
+    font-size: 1.1rem; 
+    color: #495057;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    background-color: #f0f4ff; /* Light blue background for prominence */
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 4. Text Content within results - better contrast/spacing */
+.result-section .text-content {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    padding: 15px;
+    border-radius: 6px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+/* 5. Token Display - More space for readability */
+.token-display {
+    padding: 15px;
+    line-height: 1.8;
+}
+
+/* Augmentation Results - Better organization and spacing */
+.augmentation-results {
+    /* Changing from 'grid' to 'flex-direction: column' for better spacing control on items */
+    display: flex; 
+    flex-direction: column;
+    gap: 20px; /* Increased gap between items */
+}
+
+.augmentation-item {
+    padding: 20px; 
+    border: 2px solid #e1e5ff; /* More visible border */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    background: #f8f9fa; /* Apply background here, not in the container */
+}
+
+.augmentation-item:hover {
+    border-color: #667eea;
+    background: #fdfdff;
+}
+
+.augmentation-header {
+    font-size: 1.1rem; /* Larger header */
+    font-weight: 700;
+    color: #667eea; /* Distinct color */
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #e1e5ff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.augmentation-text {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #e9ecef;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6; /* Increased line-height for better readability */
+}
+
+/* ... (The rest of your existing CSS) ... */
+
+.results-header {
+    margin-bottom: 15px;
+}
+
+.results-header h4 {
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.results-content {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid #e9ecef;
+}
+
+/* Loading Indicator */
+.loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+}
+
+.loading p {
+    color: white;
+    font-size: 1.1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .upload-area {
+        padding: 30px 20px;
+    }
+    
+    .processing-buttons {
+        flex-direction: column;
+    }
+    
+    .process-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Text Display Styles */
+.text-content {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Info Icon and Tooltip Styles */
+.info-icon {
+    display: inline-block;
+    margin-left: 8px;
+    color: #667eea;
+    cursor: help;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.info-icon:hover {
+    color: #4facfe;
+}
+
+.info-tooltip {
+    position: fixed;
+    background: rgba(0, 0, 0, 0.95);
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    max-width: 300px;
+    z-index: 10000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.2s ease;
+    pointer-events: none;
+}
+
+.info-tooltip.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.info-tooltip::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 8px solid transparent;
+    border-right-color: rgba(0, 0, 0, 0.95);
+}
+
+.info-tooltip strong {
+    color: #4facfe;
+    font-weight: 600;
+}
+
+.info-tooltip ul {
+    margin: 8px 0;
+    padding-left: 16px;
+}
+
+.info-tooltip li {
+    margin: 4px 0;
+}
+
+.token-display {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.token-item {
+    background: #e3f2fd;
+    padding: 2px 6px;
+    margin: 2px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+/* Augmentation Results */
+.augmentation-results {
+    display: grid;
+    gap: 15px;
+}
+
+.augmentation-item {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.augmentation-header {
+    font-weight: bold;
+    color: #495057;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.augmentation-text {
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #e9ecef;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+}
+
+/* New CSS for image augmentation grid (to be added to style.css) */
+ .augmentation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.augmentation-image-container {
+    text-align: center;
+    padding: 10px;
+}
+
+.augmented-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Audio/3D specific augmentation container styles */
+ .augmentation-image-container audio,
+ .augmentation-image-container .augmentation-text {
+     width: 100%;
+     max-width: none;
+ }

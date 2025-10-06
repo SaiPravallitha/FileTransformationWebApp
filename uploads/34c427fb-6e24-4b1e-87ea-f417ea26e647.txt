@@ -1,0 +1,9 @@
+Hello! This is a sample text file for testing the file transformation web application. 
+
+The application should be able to:
+1. Upload and display this text file
+2. Preprocess the text by tokenizing it
+3. Create vector representations
+4. Perform data augmentation
+
+Let's see if everything works correctly!
